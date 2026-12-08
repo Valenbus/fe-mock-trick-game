@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truco - Juego Argentino</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-amber-900 via-amber-800 to-amber-950 min-h-screen overflow-hidden">
+  <div class="fixed inset-0 pointer-events-none opacity-20" style="background-image: url('data:image/svg+xml,%3Csvg width=60 height=60 viewBox='0 0 60 60 xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h60v60H0z' fill='none'/%3E%3Cpath d='M30 5v50M5 30h50' stroke='%23ffffff' stroke-width='0.5' opacity='0.1'/%3E%3C/svg%3E');"></div>
+  
+  <header class="relative z-10 flex justify-between items-center px-8 py-4">
+    <div class="flex items-center gap-3">
+      <svg width="44" height="44" viewBox="0 0 44 44" class="text-amber-400">
+        <rect x="4" y="6" width="36" height="28" rx="4" fill="currentColor" opacity="0.85"/>
+        <rect x="7" y="9" width="30" height="22" rx="2" fill="none" stroke="#451a03" stroke-width="1.5"/>
+        <text x="22" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="#451a03">★</text>
+        <circle cx="11" cy="13" r="2" fill="#d4af37"/>
+        <circle cx="33" cy="27" r="2" fill="#d4af37"/>
+      </svg>
+      <h1 class="text-3xl font-['Playfair_Display'] font-bold text-amber-100 tracking-wide">TRUCO</h1>
+    </div>
+    <div class="flex items-center gap-4">
+      <div class="bg-amber-950/50 backdrop-blur px-4 py-2 rounded-full border border-amber-700/50">
+        <span class="text-amber-100 font-['Source_Sans_3'] text-xs uppercase tracking-wider">Ronda</span>
+        <span id="current-round" class="text-amber-400 font-bold ml-2">-</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 h-[calc(100vh-80px)] flex flex-col justify-center items-center">
+    <button onclick="goToMenu()" class="absolute top-0 left-0 m-4 z-20 bg-red-800/80 hover:bg-red-700 text-red-100 px-4 py-2 rounded-full text-sm font-semibold border border-red-600 hidden" id="back-btn">
+      ← Volver
+    </button>
+    <section id="app"></section>
+  </main>
+
+  <script src="scripts/index.js" defer></script>
+</body>
+</html>
